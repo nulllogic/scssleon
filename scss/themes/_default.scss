@@ -52,7 +52,7 @@ $html-config: (
     ),
 
     a : (
-      text-decoration : underline,
+      text-decoration : none,
       color: var(--color),
 
       _colors: (
@@ -63,13 +63,6 @@ $html-config: (
           color: '#ccc'
         )
       ),
-
-      _subclasses : (
-        '&:hover': (
-          text-decoration: none
-        ),
-      )
-
     ),
     ol: (
       margin: 0,
@@ -191,6 +184,14 @@ $content-config: (
       line-height: initial,
       font-weight: 600,
       margin: 1rem 0,
+    ),
+    a : (
+      text-decoration : underline,
+      _subclasses : (
+        '&:hover' : (
+          text-decoration : none
+        )
+      )
     ),
     p : (
       margin: 0 0 1rem 0,
