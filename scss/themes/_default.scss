@@ -187,6 +187,8 @@ $content-config: (
     ),
     a : (
       text-decoration : underline,
+      text-underline-offset: 3px,
+      text-decoration-thickness: 1px,
       _subclasses : (
         '&:hover' : (
           text-decoration : none
