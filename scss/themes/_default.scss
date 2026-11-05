@@ -237,7 +237,7 @@ $content-config: (
       margin: 0 0 1rem 0,
       line-height: clamp(1.25em, 4vw, 1.5em),
       //list-style-type: attr(type),
-      margin-inline-start: 2.525rem,
+      margin-inline-start: 1.25rem,
       _subclasses : (
         '& ol': (
           //list-style-type: attr(type),
@@ -248,11 +248,16 @@ $content-config: (
           margin: 0 0 1rem 0,
           padding-inline-start: 0.725rem,
         )
+      ),
+      _responsive : (
+        md : (
+          margin-inline-start: 2rem,
+        )
       )
     ),
     ul: (
       margin: 0 0 1rem 0,
-      margin-inline-start: 2.525rem,
+      margin-inline-start: 1.25rem,
       line-height: clamp(1.425rem, 1.425rem + 0.2451vw, 1.618rem),
       list-style-type: inherit,
       _subclasses : (
@@ -262,6 +267,11 @@ $content-config: (
         ),
         '& li': (
           margin: 0 0 1rem 0,
+        )
+      ),
+      _responsive : (
+        md : (
+          margin-inline-start: 2rem,
         )
       )
     ),
