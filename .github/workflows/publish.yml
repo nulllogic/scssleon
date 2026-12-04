@@ -20,4 +20,5 @@ jobs:
       - run: npm install -g npm@latest
       - run: npm ci || npm i
       # No NODE_AUTH_TOKEN: npm authenticates via OIDC and adds provenance automatically
-      - run: npm publish --access public
+      - run: npm --version
+      - run: npm publish --access public --loglevel verbose
