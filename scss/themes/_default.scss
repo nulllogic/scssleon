@@ -585,6 +585,7 @@ $components-config: (
       box-shadow: var(--box-shadow),
       gap: var(--gap),
       will-change: transform,
+      text-box: trim-both cap alphabetic,
 
       transition: (
         color .15s ease-out,
