@@ -245,7 +245,7 @@ $content-config: (
           margin-inline-start: 1rem,
         ),
         '& li': (
-          margin: 0 0 1rem 0,
+          margin: 0 0 .5rem 0,
           padding-inline-start: 0.725rem,
         )
       ),
@@ -262,11 +262,11 @@ $content-config: (
       list-style-type: inherit,
       _subclasses : (
         '& ul': (
-          margin: 0 0 1rem 0,
+          margin: 0 0 .5rem 0,
           margin-inline-start: 1rem,
         ),
         '& li': (
-          margin: 0 0 1rem 0,
+          margin: 0 0 .5rem 0,
         )
       ),
       _responsive : (
